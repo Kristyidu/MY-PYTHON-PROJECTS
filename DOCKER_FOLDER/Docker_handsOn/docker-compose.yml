@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  fastapi-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: dimka90/fastapi:v1.0-slim
+    container_name: fastapi-compose-container
+    ports:
+      - "8000:8000"
+    environment:
+      - ENV=production
+    restart: unless-stopped

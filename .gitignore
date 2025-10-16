@@ -1,0 +1,46 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# === Virtual environments ===
+venv/
+.env/
+env/
+.venv/
+
+# === IDEs / Editors ===
+.vscode/
+.idea/
+*.swp
+
+# === System files ===
+.DS_Store
+Thumbs.db
+
+# === Docker ===
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+.env
+
+# === Testing / Coverage ===
+htmlcov/
+.tox/
+.nox/
+.coverage
+.pytest_cache/
+
+# === Database ===
+*.db
+*.sqlite3
+
+# === Compiled code ===
+build/
+dist/
